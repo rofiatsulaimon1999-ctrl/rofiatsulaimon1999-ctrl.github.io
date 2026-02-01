@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For You 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Courier New', monospace;
+    }
+
+    body {
+      background: #0f0f14;
+      color: #f5f5f5;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 70px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1, h2 {
+      margin-bottom: 25px;
+    }
+
+    p {
+      max-width: 750px;
+      margin-bottom: 16px;
+      font-size: 1rem;
+      opacity: 0.92;
+    }
+
+    .btn {
+      margin: 12px;
+      padding: 12px 30px;
+      border-radius: 30px;
+      border: none;
+      background: #ff4d6d;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid #ff4d6d;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+      background: #ff335a;
+    }
+
+    .btn.secondary:hover {
+      background: #ff4d6d;
+    }
+
+    .terminal {
+      background: #000;
+      padding: 25px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 650px;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    .terminal span {
+      color: #00ffcc;
+    }
+
+    .timeline p,
+    .logs p {
+      background: rgba(255,255,255,0.05);
+      padding: 14px;
+      border-radius: 8px;
+      margin: 10px 0;
+      width: 100%;
+      max-width: 650px;
+      text-align: left;
+    }
+
+    .heart {
+      font-size: 3.5rem;
+      animation: pulse 1.5s infinite;
+      margin-bottom: 18px;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+      100% { transform: scale(1); }
+    }
+
+    .result {
+      display: none;
+      max-width: 700px;
+    }
+
+    footer {
+      padding: 25px;
+      font-size: 0.8rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="terminal">
+    <p><span>>></span> Initializing connection...</p>
+    <p><span>>></span> Running emotional checks...</p>
+    <p><span>>></span> Heart status: unstable (in a good way)</p>
+    <p><span>>></span> One important message loading...</p>
+  </div>
+
+  <h1 style="margin-top:35px;">Hi you 👀</h1>
+
+  <p>
+    So… this is not a mistake.  
+    And no, you didn’t click the wrong link.
+  </p>
+
+  <p>
+    This website exists because somewhere along the way,  
+    you became someone I look forward to —  
+    someone I smile about for no obvious reason.
+  </p>
+
+  <button class="btn" onclick="document.getElementById('timeline').scrollIntoView()">Enter →</button>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="timeline">
+  <h2>Our Version History 🧠</h2>
+
+  <p><strong>v1.0</strong> – We met. Casual. Normal. Or so I thought.</p>
+  <p><strong>v1.3</strong> – I noticed how easy it was to talk to you.</p>
+  <p><strong>v2.0</strong> – You started feeling familiar. Comfortable.</p>
+  <p><strong>v2.6</strong> – I caught myself checking my phone… hoping it was you.</p>
+  <p><strong>v3.0</strong> – I accepted it. Okay. I like you.</p>
+  <p><strong>v4.0</strong> – I built a whole website instead of pretending I don’t.</p>
+
+  <p>
+    Overkill? Maybe.  
+    Worth it? Absolutely.
+  </p>
+
+  <button class="btn" onclick="document.getElementById('code').scrollIntoView()">Continue →</button>
+</section>
+
+<!-- CODE CONFESSION -->
+<section id="code">
+  <h2>The Logic (Very Scientific) 💻</h2>
+
+  <pre class="terminal">
+function myHeart() {
+  if (you === "around") {
+    peace = true;
+    smile++;
+  } else {
+    missingYou = true;
+  }
+}
+
+const future = choose(you);
+
+while (life.continues) {
+  tryAgainWith(you);
+}
+  </pre>
+
+  <p>
+    I tried to act normal.  
+    I really did.
+  </p>
+
+  <p>
+    But every time you’re around,  
+    things feel lighter… easier… better.
+  </p>
+
+  <p>
+    Turns out — that’s not coincidence.  
+    That’s just you 😌
+  </p>
+
+  <button class="btn" onclick="document.getElementById('why').scrollIntoView()">Okay, why me? →</button>
+</section>
+
+<!-- WHY YOU -->
+<section id="why" class="logs">
+  <h2>Why You? (System Logs)</h2>
+
+  <p>LOG 001: You make conversations feel natural, not forced.</p>
+  <p>LOG 002: You have a calm that pulls people in.</p>
+  <p>LOG 003: You’re attractive without trying — unfair, honestly.</p>
+  <p>LOG 004: I feel like myself around you, and that matters.</p>
+  <p>LOG 005: I don’t rush you… and I don’t want to.</p>
+
+  <p>
+    I’m not here because you’re perfect.  
+    I’m here because you’re *real* —  
+    and that’s way better.
+  </p>
+
+  <button class="btn" onclick="document.getElementById('question').scrollIntoView()">One last thing →</button>
+</section>
+
+<!-- QUESTION -->
+<section id="question">
+  <div class="heart">❤️</div>
+
+  <h2>So here’s my question…</h2>
+
+  <p>
+    I could keep pretending this is just vibes.  
+    Or I could be brave for once.
+  </p>
+
+  <p>
+    Will you be my Valentine?  
+    (No pressure… okay small pressure 😌)
+  </p>
+
+  <button class="btn" onclick="answer('yes')">YES 💖</button>
+  <button class="btn secondary" onclick="answer('absolutely')">ABSOLUTELY YES 😌🔥</button>
+
+  <div id="result" class="result">
+    <h2 style="margin-top:40px;">🥹💖</h2>
+    <p id="resultText"></p>
+  </div>
+</section>
+
+<footer>
+  Built with courage, curiosity, and a dangerous amount of feelings.
+</footer>
+
+<script>
+  function answer(type) {
+    const result = document.getElementById('result');
+    const text = document.getElementById('resultText');
+
+    if (type === 'yes') {
+      text.innerHTML = `
+        You said YES 🥹💖 <br><br>
+        That just made my entire day.  
+        Okay… maybe my whole week.  
+        Thank you for choosing me.
+      `;
+    } else {
+      text.innerHTML = `
+        ABSOLUTELY YES?? 😭🔥 <br><br>
+        Wow.  
+        I’m smiling like I just won something important —  
+        because I did.  
+        It’s you 💖
+      `;
+    }
+
+    result.style.display = 'block';
+  }
+</script>
+
+</body>
+</html>
